@@ -1,0 +1,7 @@
+__pycache__/
+logs/
+reports/
+
+# built by GitHub Actions, not committed
+docs/*.html
+docs/work.json
