@@ -9,9 +9,14 @@ SCAN_TITLE = "page {page} of the print of 1886: show the scan"
 PDF_OFFSET = 0
 SKIP_EMPTY = True
 PAGES, FIXES = {}, []            # the page starts are in data/part-NN.rows.txt
-PARTS = {1: ("The meeting with Ḥai", "The narrator leaves home, meets an old man whom time has not touched, and is warned against his companions", (1, 1), (1, 1))}
-DONE, ALL = 620, 2200            # Hebrew words; ALL is an estimate from Egers's print
-PLAN = f"About {round(100 * DONE / ALL)}% of the work is done, counted in words. To come: the spring of life, the four elements, the spheres of the planets, the angels, and God."
+PARTS = {
+    1: ("The meeting with Ḥai", "The narrator leaves home, meets an old man whom time has not touched, and is warned against his companions", (1, 1), (1, 1)),
+    2: ("The city of the earth", "The three parts of the universe and the spring of life; man and the horns of Satan; the animals, the plants and the minerals", (1, 2), (1, 2)),
+    3: ("The elements and the first four heavens", "Through water, air and fire to the spheres of the Moon, Mercury, Venus and the Sun", (1, 3), (1, 3)),
+    4: ("From Mars to the ninth sphere", "The kingdoms of Mars, Jupiter, Saturn and the fixed stars, and the plain sphere that moves them all", (1, 4), (1, 4)),
+    5: ("The world of the angels", "The angels and the souls, the One who cannot be seen, and the farewell to Ḥai", (1, 5), (1, 5)),
+}
+PLAN = ""                       # the line of oskit.play about the parts to come: none, the work is complete
 
 BEFORE = """A man leaves his home and his family. In a field he meets an old man whom the years have not changed, Ḥai ben Mekitz, "Living, son of one who is awake". Ḥai warns
 him against the companions who travel with him, and then leads him up through the whole universe: earth, water, air and fire, the planets with their peoples, the
@@ -20,7 +25,8 @@ ABOUT = """Abraham ibn Ezra (1089/1092–1164), poet, astronomer and commentator
 The Berlin manuscript says that he sent it as an epistle to Rabbi Samuel ibn Jāmiʿ."""
 INDEX_BODY = f"""<h2>The language and the model</h2>
 <ul>
-<li><b>Ibn Ezra wrote this work in Hebrew.</b> Only the heading in front of it, four rows, is in Arabic (in Hebrew letters). It is by the medieval collector of his poems.</li>
+<li><b>Ibn Ezra wrote this work in Hebrew.</b> Only the headings are in Arabic (in Hebrew letters): four rows at the beginning, the names of the
+spheres, and the last words. They are by the medieval collector of his poems.</li>
 <li><b>The model was Arabic:</b> <i>Ḥayy ibn Yaqẓān</i>, a short tale by Avicenna (Ibn Sina, died 1037). It is another work. Ibn Ezra did not translate it, but told it again with great freedom.</li>
 </ul>
 <h2>The Hebrew text</h2>
@@ -46,7 +52,7 @@ headings a dot above a letter is shown as a geresh after it (ת׳).</li>
 <li><b>Notes.</b> The mark ⚠ leads to a note on an uncertain rendering, a word play or the sense of the allegory.</li>
 </ul>"""
 WORK = {"schema": 1, "slug": SLUG, "order": 41, "kind": "translation", "title": "Abraham ibn Ezra, *Ḥai ben Mekitz*", "short_title": "*Ḥai ben Mekitz*",
-        "title_he": TITLE_HE, "author": "Abraham ibn Ezra (1089/1092–1164)", "source_lang": "Hebrew", "status_label": "In progress · the meeting with Ḥai",
+        "title_he": TITLE_HE, "author": "Abraham ibn Ezra (1089/1092–1164)", "source_lang": "Hebrew", "status_label": "Complete",
         "start": "part-01.html", "start_label": "The meeting with Ḥai",
         "summary": "A journey through the universe in rhymed prose, 12th century, after an Arabic tale of Avicenna: Hebrew with an English translation row by row.",
         "base_edition": {"label": "Berlin State Library, Ms. or. fol. 1233, leaves 69v–73r", "scan_url": MS},

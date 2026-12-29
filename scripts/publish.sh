@@ -5,5 +5,7 @@ git add data/*.txt data/*.json sample scripts/*.py scripts/publish.sh docs/style
 git commit -q -m "$1
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
+git fetch -q origin
+git rebase -q origin/main          # the build on GitHub commits the citation files
 git push -q origin main
 git log --oneline -1
