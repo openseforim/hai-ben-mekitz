@@ -1,0 +1,33 @@
+{
+  "title": "Abraham ibn Ezra, Ḥai ben Mekitz: reading edition with English translation",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "description": "<p>A journey through the universe in rhymed prose, 12th century, after an Arabic tale of Avicenna: Hebrew with an English translation row by row.</p><p>Row-aligned Hebrew and English; the Hebrew copied from the images of the manuscript.</p><p>Language: Hebrew text with an English translation (ISO 639-3: heb, eng).</p><p>Read online: <a href=\"https://openseforim.org/hai-ben-mekitz/\">https://openseforim.org/hai-ben-mekitz/</a></p>",
+  "creators": [
+    {
+      "name": "Brand, Ezra"
+    }
+  ],
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Judaica",
+    "Hebrew",
+    "digital humanities",
+    "translation",
+    "digital edition"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://openseforim.org/hai-ben-mekitz/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN859684350&PHYSID=PHYS_0144",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-book"
+    }
+  ]
+}

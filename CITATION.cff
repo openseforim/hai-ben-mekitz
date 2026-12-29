@@ -1,13 +1,20 @@
 cff-version: 1.2.0
 message: "If you use this edition, please cite it as below."
-title: "Abraham ibn Ezra, Ḥai ben Mekitz: Hebrew text with English translation"
+title: "Abraham ibn Ezra, Ḥai ben Mekitz: reading edition with English translation"
 type: dataset
 authors:
-  - name: "Open Seforim"
-    website: "https://openseforim.org"
-editors:
   - family-names: Brand
     given-names: Ezra
+abstract: "A journey through the universe in rhymed prose, 12th century, after an Arabic tale of Avicenna: Hebrew with an English translation row by row. Row-aligned Hebrew and English; the Hebrew copied from the images of the manuscript."
+license: CC-BY-SA-4.0
 url: "https://openseforim.org/hai-ben-mekitz/"
 repository-code: "https://github.com/openseforim/hai-ben-mekitz"
-license: CC-BY-SA-4.0
+languages:
+  - eng
+  - heb
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"
