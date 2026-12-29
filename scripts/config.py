@@ -39,7 +39,8 @@ that Rosin gives, and Berlin 1845. The two forms are not mixed here.</li>
 <li><b>Older translations.</b> David Rosin gave the Hebrew with a rhymed German translation and a commentary in <i>Reime und Gedichte des Abraham Ibn Esra</i> (Breslau, 1891), at
 <a href="https://books.google.com/books?id=Sk_NYf6OaLUC&pg=PA167">Google Books</a>. The English here was compared with his, and many of the notes on the allegory are from him; they name him.
 Aaron W. Hughes published an English translation in <i>The Texture of the Divine</i> (Indiana University Press, 2004). It is in copyright and was not used.</li>
-<li><b>Rows.</b> One row is a pair or a small group of rhymed clauses; a slanted stroke divides them. The division into rows is ours. The scribe's short sign for אלהים is written out.</li>
+<li><b>Rows.</b> One row is a pair or a small group of rhymed clauses; a slanted stroke divides them. The division into rows is ours. The scribe's short sign for אלהים is written out. In the Arabic
+headings a dot above a letter is shown as a geresh after it (ת׳).</li>
 <li><b>English.</b> Natural and close, row for row; the rhyme is not kept.</li>
 <li><b>Biblical phrases.</b> References in gray brackets identify them; each was checked against the verse. Verse numbers are those of the Hebrew Bible.</li>
 <li><b>Notes.</b> The mark ⚠ leads to a note on an uncertain rendering, a word play or the sense of the allegory.</li>

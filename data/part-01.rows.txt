@@ -1,14 +1,14 @@
 @heading
-<p139> אלפצל אלת̇אלת̇ מנה / פי מא קאלה מן אלנת̇ר אלמסגוע / ג̇יר אלמקפי
+<p139> אלפצל אלת׳אלת׳ מנה / פי מא קאלה מן אלנת׳ר אלמסגוע / ג׳יר אלמקפי
 The third section of it [the collected poems]: what he composed in rhymed prose without a fixed rhyme. ⚠1
 
-מן ד̇אלך רסאלה תכלם פיהא עלי אלעואלם אלת̇לת̇ה / עלי טריק אללג̇ז
+מן ד׳אלך רסאלה תכלם פיהא עלי אלעואלם אלת׳לת׳ה / עלי טריק אללג׳ז
 Part of this is an epistle in which he spoke of the three worlds, ⚠2 by way of a riddle.
 
-געלהא עלי לסאן מן לם יערף / סמאה חי בן מקיץ מטאבקא לג̇רצ̇ה
+געלהא עלי לסאן מן לם יערף / סמאה חי בן מקיץ מטאבקא לג׳רצ׳ה
 He put it in the mouth of an unknown man, whom he named Ḥai ben Mekitz, to suit his purpose.
 
-וכאנה חאד̇י בהא רסאלה חי בן יקצ̇אן / אלמנסובה לאבן סינא / והי
+וכאנה חאד׳י בהא רסאלה חי בן יקצ׳אן / אלמנסובה לאבן סינא / והי
 It seems that he modeled it on the epistle *Ḥayy ibn Yaqẓān*, which is ascribed to Ibn Sina. This is it: ⚠3
 
 @prose

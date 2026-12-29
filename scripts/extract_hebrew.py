@@ -9,6 +9,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import config as C  # noqa: E402
+
 sys.stdout.reconfigure(encoding="utf-8")
 blocks = []
 notes = {}
@@ -35,11 +38,18 @@ if used != {int(k) for k in notes}:
     sys.exit(f"calls and data/vatican-NN.json differ: {used ^ {int(k) for k in notes}}")
 
 
+for f in [*(ROOT / "data").glob("part-*.rows.txt"), *(ROOT / "data").glob("part-*.notes.json"), *(ROOT / "data").glob("vatican-*.json")]:
+    if "\u0307" in f.read_text(encoding="utf-8"):
+        print(f"WARNING {f.name}: a combining dot (U+0307): the Hebrew fonts of the site do not have it, and phones show boxes; write a geresh after the letter")
+live = [b for b in blocks if b["scene"] in C.PARTS]        # every part is checked; only the parts in config.PARTS are written for the build
+notes = {k: v for k, v in notes.items() if int(k) // 1000 in C.PARTS}
+
+
 def dump(name, d):
     (ROOT / "data" / name).write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
-dump("he_all.json", blocks)
+dump("he_all.json", live)
 dump("ed_notes.he.json", {k: v[0] for k, v in notes.items()})
 dump("ed_notes.en.json", {k: v[1].replace("*", "") for k, v in notes.items()})
 print(len(blocks), "blocks,", sum(len(b["lines"]) for b in blocks), "rows,", sum(len(x.replace("/", " ").split()) for b in blocks for x in b["lines"]), "Hebrew words,", len(notes), "readings")
