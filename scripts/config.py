@@ -52,7 +52,7 @@ headings a dot above a letter is shown as a geresh after it (ת׳).</li>
 <li><b>Notes.</b> The mark ⚠ leads to a note on an uncertain rendering, a word play or the sense of the allegory.</li>
 </ul>"""
 WORK = {"schema": 1, "slug": SLUG, "order": 41, "kind": "translation", "title": "Abraham ibn Ezra, *Ḥai ben Mekitz*", "short_title": "*Ḥai ben Mekitz*",
-        "title_he": TITLE_HE, "author": "Abraham ibn Ezra (1089/1092–1164)", "source_lang": "Hebrew", "status_label": "Complete",
+        "doi": "10.5281/zenodo.25788382", "title_he": TITLE_HE, "author": "Abraham ibn Ezra (1089/1092–1164)", "source_lang": "Hebrew", "status_label": "Complete",
         "start": "part-01.html", "start_label": "The meeting with Ḥai",
         "summary": "A journey through the universe in rhymed prose, 12th century, after an Arabic tale of Avicenna: Hebrew with an English translation row by row.",
         "base_edition": {"label": "Berlin State Library, Ms. or. fol. 1233, leaves 69v–73r", "scan_url": MS},
