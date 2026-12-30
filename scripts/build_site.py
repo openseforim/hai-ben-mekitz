@@ -23,7 +23,6 @@ class Builder(play.Builder):
         f = self.docs / f"part-{num:02d}.html"
         if kw.get("write", True):
             t = f.read_text(encoding="utf-8")
-            t = re.sub(r'(<p class="he"[^>]*>)((?:(?!</p>).)*?)(<a class="pg"[^>]*>[^<]*</a>)', r"\1\3 \2", t)     # the label stands before the Hebrew
             t = re.sub(r'(class="ed" href="#e)(\d+)("[^>]*>)\d+</a>', lambda m: f"{m[1]}{m[2]}{m[3]}{int(m[2]) % 1000}</a>", t)
             t = re.sub(r'(<a class="back" href="#c\d+"[^>]*><b>)(\d+)</b>', lambda m: f"{m[1]}{int(m[2]) % 1000}</b>", t)
             t = re.sub(r"reading (\d{4})\b", lambda m: f"reading {int(m[1]) % 1000}", t)
